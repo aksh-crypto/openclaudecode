@@ -4,6 +4,8 @@
 
 This repository now includes a standalone, animated civic complaint experience in [index.html](index.html).
 
+The public demo is available through GitHub Pages at `https://aksh-crypto.github.io/openclaudecode/` after Pages finishes its first deployment.
+
 ## Preview
 
 Open `index.html` directly in a browser, or run a local server:
