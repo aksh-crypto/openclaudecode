@@ -1,5 +1,23 @@
 [English](README.md) | [中文](README_CN.md)
 
+# Nagar Mitra civic complaint webpage
+
+This repository now includes a standalone, animated civic complaint experience in [index.html](index.html).
+
+## Preview
+
+Open `index.html` directly in a browser, or run a local server:
+
+```bash
+python3 -m http.server 4173
+```
+
+Then visit `http://localhost:4173/index.html`.
+
+The demo stores submitted complaints in the browser's local storage. It does not send data to a municipal system. Contributions to add authentication, a backend, geocoding, complaint APIs, or municipal integrations are welcome.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines and [LICENSE](LICENSE) for the MIT license.
+
 # Claude Code — Source Architecture Deep Dive
 
 > A comprehensive architectural analysis of Anthropic's official CLI coding assistant
