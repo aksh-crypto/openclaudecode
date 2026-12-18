@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Nagar Mitra</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20V8l8-4 8 4v12"/><path d="M8 20v-6h8v6"/></svg></span>Nagar Mitra</a>
+      <div class="nav-links"><a href="issues.html">Issues</a><a class="active" href="about.html">About</a><a href="index.html#categories">Report issue</a></div>
+      <a class="nav-action" href="index.html">Back home</a>
+    </nav>
+    <header class="page-hero"><div class="eyebrow">About the app</div><h1>Clear reports make civic action easier.</h1><p>Nagar Mitra is a static civic-reporting interface that organizes an issue, preserves a local copy on the user's device, and sends it to a public issue tracker only when the user chooses to publish it.</p></header>
+    <section class="content about-grid">
+      <article class="about-card"><h2>How it works</h2><ol class="steps"><li><div><strong>Describe</strong><p>Choose a category, severity and location, then add a specific description.</p></div></li><li><div><strong>Save</strong><p>The report is stored in browser local storage for this device. It is not sent to a server or municipal department.</p></div></li><li><div><strong>Publish</strong><p>The app opens a pre-filled GitHub issue. You review and publish it in the public tracker yourself.</p></div></li></ol></article>
+      <aside class="about-card privacy-note"><h2>Privacy and limitations</h2><p>This demo does not automatically contact a municipality, police department or emergency service.</p><ul><li>Location is used only to populate the report field.</li><li>Mobile numbers stay in the browser and are not uploaded here.</li><li>Live issue and repository counts come directly from the GitHub API.</li><li>Never publish personal, private or emergency information.</li></ul></aside>
+      <article class="about-card"><h2>Real data</h2><p>The home page retrieves live repository and fork counts. The Issues page retrieves real open or closed issues from the upstream project tracker because Issues are disabled on this demo repository. If GitHub is unavailable, the page states that clearly instead of inventing results.</p></article>
+      <article class="about-card"><h2>For developers</h2><p>The app is a dependency-free static website built with HTML, CSS and JavaScript. It works through GitHub Pages and can be extended with authentication and an official municipal API.</p><a class="button" href="https://github.com/aksh-crypto/openclaudecode">View repository</a></article>
+    </section>
+    <footer class="open-source-footer"><span>Nagar Mitra civic-reporting demo</span><a href="index.html">Return to the app →</a></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

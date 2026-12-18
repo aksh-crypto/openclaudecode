@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nagar Mitra helps citizens organize civic issue reports and share them with the public issue tracker.">
+  <title>Nagar Mitra - Better streets, better cities</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a class="brand" href="index.html" aria-label="Nagar Mitra home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V8l8-4 8 4v12"/><path d="M8 20v-6h8v6M8 10h.01M12 10h.01M16 10h.01"/></svg>
+        </span>
+        Nagar Mitra
+      </a>
+      <div class="nav-links">
+        <a href="issues.html">Issues</a>
+        <a href="about.html">About</a>
+        <a href="#categories">Report issue</a>
+      </div>
+      <button class="nav-action" type="button" data-open-modal><span>New complaint</span></button>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow">Citizenship in action</div>
+        <h1>Better streets.<br><em>Better cities.</em></h1>
+        <p>Document potholes, drainage blocks and everyday civic issues, then share the report with a public GitHub issue tracker.</p>
+        <div class="hero-actions">
+          <button class="primary-button" type="button" data-open-modal>Report an issue <span class="arrow" aria-hidden="true">→</span></button>
+          <a class="text-link" href="issues.html">View live issues</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of civic issues around a city map">
+        <div class="map-stage">
+          <div class="issue-pin pin-pothole" title="Pothole"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 15c2-4 4-7 8-7s6 3 8 7"/><path d="M6 17c3 1 9 1 12 0"/></svg></div>
+          <div class="issue-pin pin-drain" title="Drainage"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12h18M5 8h14M7 16h10"/><path d="M12 8v8"/></svg></div>
+          <div class="issue-pin pin-light" title="Street light"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 20h6M10 17h4"/><path d="M8 9a4 4 0 018 0c0 3-2 4-2 6h-4c0-2-2-3-2-6z"/></svg></div>
+          <div class="map-card">
+            <div class="status-pill">Live issue tracker</div>
+            <h3>Public, reviewable reports</h3>
+            <p>Open GitHub to follow and contribute</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-strip" aria-label="Live repository statistics">
+      <div class="stat"><span class="stat-icon">◉</span><div><strong id="stat-open-issues">—</strong><span>Open repository issues</span></div></div>
+      <div class="stat"><span class="stat-icon">⑂</span><div><strong id="stat-forks">—</strong><span>Repository forks</span></div></div>
+      <div class="stat"><span class="stat-icon">⌂</span><div><strong id="stat-local">0</strong><span>Reports saved locally</span></div></div>
+    </section>
+
+    <section class="categories" id="categories">
+      <div class="section-heading"><h2>What needs attention?</h2><p>Choose a category to begin</p></div>
+      <div class="category-grid">
+        <button class="category-card" type="button" data-category="Pothole"><span class="category-icon">↗</span><strong>Potholes</strong><span>Road damage and cracks</span></button>
+        <button class="category-card" type="button" data-category="Drainage"><span class="category-icon">≋</span><strong>Drainage</strong><span>Blocked drains and flooding</span></button>
+        <button class="category-card" type="button" data-category="Garbage"><span class="category-icon">□</span><strong>Garbage</strong><span>Uncollected waste</span></button>
+        <button class="category-card" type="button" data-category="Street Light"><span class="category-icon">●</span><strong>Street lights</strong><span>Not working or damaged</span></button>
+      </div>
+    </section>
+    <footer class="open-source-footer">
+      <span>Live repository information · User reports remain in this browser</span>
+      <a href="https://github.com/aksh-crypto/openclaudecode">View source on GitHub →</a>
+    </footer>
+  </main>
+
+  <div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="complaint-modal">
+      <div class="modal-header"><div><h2 id="modal-title">Report a civic issue</h2><p>Save locally, then continue to GitHub to publish the report.</p></div><button class="close-button" type="button" id="close-modal" aria-label="Close">×</button></div>
+      <form id="complaint-form">
+        <div class="form-grid">
+          <div class="field"><label for="category">Issue category</label><select id="category" name="category" required><option value="">Select category</option><option>Pothole</option><option>Drainage</option><option>Garbage</option><option>Street Light</option><option>Water Supply</option><option>Other</option></select></div>
+          <div class="field"><label for="severity">Severity</label><select id="severity" name="severity" required><option>Low</option><option selected>Medium</option><option>High</option><option>Emergency</option></select></div>
+          <div class="field full"><label for="location">Location</label><div class="location-row"><input id="location" name="location" placeholder="Area, landmark or coordinates" required><button class="location-button" type="button" id="use-location" title="Use current location" aria-label="Use current location">⌖</button></div></div>
+          <div class="field full"><label for="description">Describe the issue</label><textarea id="description" name="description" placeholder="Add useful details such as size, duration or nearby landmark..." required></textarea></div>
+          <div class="field full"><label for="phone">Mobile number <span style="color:#89948f">(optional)</span></label><input id="phone" name="phone" type="tel" inputmode="tel" placeholder="+91 98765 43210"></div>
+        </div>
+        <div class="submit-row"><button class="primary-button" type="submit">Save and continue <span class="arrow">→</span></button></div>
+      </form>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"><strong>Report saved</strong><span id="toast-text">Saved on this device</span><br><a id="toast-issue" href="issues.html">Continue to issue tracker →</a></div>
+  <script src="app.js"></script>
+</body>
+</html>

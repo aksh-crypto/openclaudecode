@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Issue tracker - Nagar Mitra</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20V8l8-4 8 4v12"/><path d="M8 20v-6h8v6"/></svg></span>Nagar Mitra</a>
+      <div class="nav-links"><a class="active" href="issues.html">Issues</a><a href="about.html">About</a><a href="index.html#categories">Report issue</a></div>
+      <a class="nav-action" href="https://github.com/openclaudecode/openclaudecode/issues/new">New issue</a>
+    </nav>
+    <header class="page-hero"><div class="eyebrow">Live GitHub data</div><h1>Community issue tracker</h1><p>Browse actual open and closed issues for this project. Selecting an issue opens its real GitHub page.</p></header>
+    <section class="content">
+      <div class="issue-toolbar"><div><strong id="issue-count">Repository issues</strong></div><select id="issue-filter" aria-label="Filter issues"><option value="open">Open issues</option><option value="closed">Closed issues</option><option value="all">All issues</option></select></div>
+      <div class="issue-list" id="issue-list"><div class="loading">Loading live issues from GitHub...</div></div>
+    </section>
+    <footer class="open-source-footer"><span>Issue content is retrieved from GitHub</span><a href="https://github.com/openclaudecode/openclaudecode/issues">Open GitHub issues →</a></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
